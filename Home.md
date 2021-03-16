@@ -12,6 +12,7 @@ Originally, the rewrite of AngularJS was called "Angular 2", but this led to con
 > _https://www.ngdevelop.tech/angular-js-vs-angular-2_
 
 ### Versions
+> _https://angular.io/guide/releases_
 **Angular 2**
 
 **Angular 3**
