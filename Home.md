@@ -35,7 +35,7 @@ Originally, the rewrite of AngularJS was called "Angular 2", but this led to con
 
 ## Timeline
 ![Angular Timeline](https://i1.wp.com/www.bootstrapdash.com/wp-content/uploads/2020/07/timeline-angular-js.jpg?resize=1000%2C800&ssl=1)
-_> _https://www.bootstrapdash.com/angular-release-date/__
+> _https://www.bootstrapdash.com/angular-release-date/_
 
 # Best Practices
 # Ressources
