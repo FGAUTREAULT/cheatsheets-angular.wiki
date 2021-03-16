@@ -20,9 +20,10 @@ Originally, the rewrite of AngularJS was called "Angular 2", but this led to con
 
 Angular 2 is a complete rewrite from AngularJS.
 * Released in september 2016
-* Typescript
-* Mobile First
+* Typescript, modern, faster, and highly scalable framework
 * Language available ES5, ES6, TypeScript or Dart
+* Web components based architecture
+* Dependency Injection
 
 **[Angular 3](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-3)**
 
