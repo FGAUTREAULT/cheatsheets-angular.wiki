@@ -13,14 +13,23 @@ Originally, the rewrite of AngularJS was called "Angular 2", but this led to con
 
 ### Versions
 **Angular 2**
+
 **Angular 3**
+
 **Angular 4**
+
 **Angular 5**
+
 **Angular 6**
+
 **Angular 7**
+
 **Angular 8**
+
 **Angular 9**
+
 **Angular 10**
+
 
 ## Timeline
 
