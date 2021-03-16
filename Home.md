@@ -23,6 +23,7 @@ Angular 2 is a complete rewrite from AngularJS.
 * Typescript, modern, faster, and highly scalable framework
 * Language available ES5, ES6, TypeScript or Dart
 * Web components based architecture
+* Module, Directive/Pipe, Template
 * Dependency Injection
 
 **[Angular 3](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-3)**
