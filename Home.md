@@ -27,9 +27,7 @@ Angular 2 is a complete rewrite from AngularJS.
 
 **[Angular 3](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-3)**
 
-Your text here...
-* Released in date...
-* Your text here...
+**Angular 3 was skipped**. Reason behind this is that version mismatch between @angular/core, @angular/compiler  and @angular/router libraries.
 
 **[Angular 4](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-4)**
 
