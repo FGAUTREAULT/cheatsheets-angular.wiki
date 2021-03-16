@@ -35,5 +35,6 @@ Originally, the rewrite of AngularJS was called "Angular 2", but this led to con
 
 _> _https://www.ngdevelop.tech/angular/history/__
 
+# Best Practices
 # Ressources
 https://www.ngdevelop.tech/angular/history/
