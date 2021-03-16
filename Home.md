@@ -11,9 +11,20 @@ AngularJS was originally developed in 2009 by Miško Hevery at Brat Tech LLC as 
 Originally, the rewrite of AngularJS was called "Angular 2", but this led to confusion among developers. To clarify, the Team announced that separate terms should be used for each framework with "AngularJS" referring to the 1.X versions and "Angular" without the "JS" referring to versions 2 and up.
 > _https://www.ngdevelop.tech/angular-js-vs-angular-2_
 
+### Versions
+**Angular 2**
+**Angular 3**
+**Angular 4**
+**Angular 5**
+**Angular 6**
+**Angular 7**
+**Angular 8**
+**Angular 9**
+**Angular 10**
+
 ## Timeline
 
-_https://www.ngdevelop.tech/angular/history/_
+_> _https://www.ngdevelop.tech/angular/history/__
 
 # Ressources
 https://www.ngdevelop.tech/angular/history/
