@@ -4,10 +4,15 @@ Angular (commonly referred to as "Angular 2+" or "Angular v2 and above") is a Ty
 
 # History
 ## AngularJS
-
-_https://angularjs.org/_
+AngularJS was originally developed in 2009 by Miško Hevery at Brat Tech LLC as a software for easy-to-make applications for the enterprise. In 2010 they abandonned the project and released Angular as an open-source library. First version was released in 2010, written in JavaScript. Google took the project from there and rewrite it into a complete new framework known at the time as Angular2. AngularJS is now in its version 1.8.2, still maintained by Google.
+_https://angularjs.org/_ & _https://en.wikipedia.org/wiki/AngularJS_
 
 ## Angular
+
+
+## Timeline
+
+_https://www.ngdevelop.tech/angular/history/_
 
 # Ressources
 https://www.ngdevelop.tech/angular/history/
