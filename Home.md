@@ -24,7 +24,11 @@ Angular 2 is a complete rewrite from AngularJS.
 * Mobile First
 * Language available ES5, ES6, TypeScript or Dart
 
-**Angular 3**
+**[Angular 3](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-3)**
+
+<Your text here>
+* Released in <date>
+* <Your text here>...
 
 **Angular 4**
 
