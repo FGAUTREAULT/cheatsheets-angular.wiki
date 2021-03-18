@@ -73,6 +73,8 @@ Angular 6 is a key version with a lot of content added like the use of Elements 
 * RxJS v6
 * Service Workers ???
 * Ivy introduction
+* Typescript 3 ???
+* New Router ???
 
 **[Angular 7 - Ease of use](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-7)**
 
@@ -83,11 +85,16 @@ No major updates here
 * Content Projection support in Angular Elements
 * Better error handling
 
-**[Angular 8](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-8)**
+**[Angular 8 - Slim fit & stability](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-8)**
 
-Your text here...
+Smaller, better, faster, stronger!
 * Released in May 2019
-* Your text here...
+* Differential Loading by Default
+* Builder & Workspace APIs in CLI.
+* Web Worker Support
+* ng deploy is added in Angular CLI 8.3.0
+* Deprecation guide
+> _https://angular.io/guide/deprecations_
 
 **[Angular 9](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-9)**
 
