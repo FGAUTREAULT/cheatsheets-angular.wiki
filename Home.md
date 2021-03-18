@@ -16,7 +16,7 @@ Originally, the rewrite of AngularJS was called "Angular 2", but this led to con
 
 > _https://github.com/angular/angular/blob/master/CHANGELOG.md_
 
-**[Angular 2](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-2)**
+**[Angular 2 - Basis of the Framework](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-2)**
 
 Angular 2 is a complete rewrite from AngularJS.
 * Released in september 2016
@@ -25,12 +25,16 @@ Angular 2 is a complete rewrite from AngularJS.
 * Web components based architecture
 * Module, Directive/Pipe, Service, Template
 * Dependency Injection
+* Router, Guard, Resolver, Lazyloading ??
+* Reactive Forms ??
+* RxJS
+* Internationalization
 
-**[Angular 3](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-3)**
+**[Angular 3 - Version was skipped](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-3)**
 
 **Angular 3 was skipped**. Reason behind this is that version mismatch between @angular/core, @angular/compiler  and @angular/router libraries.
 
-**[Angular 4](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-4)**
+**[Angular 4 - Increase of performance and stability](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-4)**
 
 No major changes, objective was to increase performance and bug fix.
 * Released in March 2017
