@@ -59,7 +59,7 @@ No major improvements rather than increase performance of the overall framework
 
 **[Angular 6 - Major release](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-6)** ✋
 
-Your text here...
+Angular 6 is a key version with a lot of content added like the use of Elements to build reusable web component, Schematics, Material CDK, etc.
 * Released in May 2018
 * Two new angular cli commands added : ng update and ng add
 * Angular Elements
@@ -74,11 +74,14 @@ Your text here...
 * Service Workers ???
 * Ivy introduction
 
-**[Angular 7](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-7)**
+**[Angular 7 - Ease of use](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-7)**
 
-Your text here...
+No major updates here
 * Released in Oct 2018
-* Your text here...
+* Bundle budgets in CLI.
+* Angular Material & CDK: Virtual Scrolling & Drag and Drop
+* Content Projection support in Angular Elements
+* Better error handling
 
 **[Angular 8](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-8)**
 
