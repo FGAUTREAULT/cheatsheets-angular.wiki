@@ -32,9 +32,10 @@ Angular 2 is a complete rewrite from AngularJS.
 
 **[Angular 4](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-4)**
 
-Your text here...
+No major changes, objective was to increase performance and bug fix.
 * Released in March 2017
-* Your text here...
+* Components size reduced by 60%
+* Faster compilation
 
 **[Angular 5](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-5)**
 
