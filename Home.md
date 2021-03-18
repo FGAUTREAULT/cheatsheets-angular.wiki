@@ -16,14 +16,14 @@ Originally, the rewrite of AngularJS was called "Angular 2", but this led to con
 
 > _https://github.com/angular/angular/blob/master/CHANGELOG.md_
 
-**[Angular 2 - Basis of the Framework](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-2)**
+**[Angular 2 - Core Framework](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-2)**
 
 Angular 2 is a complete rewrite from AngularJS.
 * Released in september 2016
 * Typescript, modern, faster, and highly scalable framework
 * Language available ES5, ES6, TypeScript or Dart
 * Web components based architecture
-* Module, Directive/Pipe, Service, Template
+* Module, Directive/Pipe, Service, Template, Provider
 * Dependency Injection
 * Lyfecycle & Detect change
 * Router, Guard, Resolver, Lazyloading ??
@@ -32,6 +32,8 @@ Angular 2 is a complete rewrite from AngularJS.
 * Internationalization
 * AOT/JIT
 * Zone
+* Material UI ???
+* ViewChild/ViewChildren
 
 **[Angular 3 - Version was skipped](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-3)**
 
@@ -43,18 +45,34 @@ No major changes, objective was to increase performance and bug fix.
 * Released in March 2017
 * Components size reduced by 60%
 * Faster compilation
+* Server side rendering ???
 
-**[Angular 5](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-5)**
+**[Angular 5 - Increase performance ](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-5)**
 
-Your text here...
+No major improvements rather than increase performance of the overall framework
 * Released in Nov 2017
-* Your text here...
+* Build Optimizer, Zone & Compiler improvements
+* Universal State Transfer API and DOM Support
+* Internationalized Pipes
+* Progressive WEB Apps ???
+* AOT by default
 
-**[Angular 6](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-6)**
+**[Angular 6 - Major release](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-6)**
 
 Your text here...
 * Released in May 2018
-* Your text here...
+* Two new angular cli commands added : ng update and ng add
+* Angular Elements
+* Component Dev Kit (CDK)
+* Angular Material Starter Components
+* CLI Workspaces
+* Schematics
+* Library Support
+* Tree Shakable Providers
+* Animations Performance Improvements
+* RxJS v6
+* Service Workers ???
+* Ivy introduction
 
 **[Angular 7](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-7)**
 
