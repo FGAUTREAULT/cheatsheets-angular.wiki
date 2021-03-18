@@ -16,7 +16,7 @@ Originally, the rewrite of AngularJS was called "Angular 2", but this led to con
 
 > _https://github.com/angular/angular/blob/master/CHANGELOG.md_
 
-**[Angular 2 - Core Framework](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-2)**
+**[Angular 2 - Core Framework](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-2)** ✋
 
 Angular 2 is a complete rewrite from AngularJS.
 * Released in september 2016
@@ -57,7 +57,7 @@ No major improvements rather than increase performance of the overall framework
 * Progressive WEB Apps ???
 * AOT by default
 
-**[Angular 6 - Major release](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-6)**
+**[Angular 6 - Major release](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-6)** ✋
 
 Your text here...
 * Released in May 2018
