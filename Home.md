@@ -96,11 +96,17 @@ Smaller, better, faster, stronger!
 * Deprecation guide
 > _https://angular.io/guide/deprecations_
 
-**[Angular 9](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-9)**
+**[Angular 9 - Ivy Compiler](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-9)** ✋
 
-Your text here...
+It is the synchronized major release with Angular CLI 9 and Angular Material 9 and came up with the most awaited Ivy compiler.
 * Released in Feb 2020
-* Your text here...
+* Ivy Compiler by default
+* New Options for providedIn property in @Injectable Decorator
+* Component harnesses
+* Angular Material New Component Google Maps & Youtube
+* Stability & performance
+* Testing
+* Better Server Side Rendering
 
 **[Angular 10](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-10)**
 
