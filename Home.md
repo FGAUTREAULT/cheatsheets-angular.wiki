@@ -12,9 +12,16 @@ Originally, the rewrite of AngularJS was called "Angular 2", but this led to con
 > _https://www.ngdevelop.tech/angular-js-vs-angular-2_
 
 ### Versions
+Change logs:
 > _https://angular.io/guide/releases_
 
 > _https://github.com/angular/angular/blob/master/CHANGELOG.md_
+
+To easily update: 
+> _https://update.angular.io/_
+
+Deprecation Guide:
+> _https://angular.io/guide/deprecations_
 
 **[Angular 2 - Core Framework](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-2)** ✋
 
@@ -107,6 +114,7 @@ It is the synchronized major release with Angular CLI 9 and Angular Material 9 a
 * Stability & performance
 * Testing
 * Better Server Side Rendering
+* Type-Safe changes
 
 **[Angular 10](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-10)**
 
