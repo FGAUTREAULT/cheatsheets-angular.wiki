@@ -39,7 +39,7 @@ Angular 2 is a complete rewrite from AngularJS.
 * Internationalization
 * AOT/JIT
 * Zone
-* Material UI ???
+* Material UI optional ???
 * ViewChild/ViewChildren
 
 **[Angular 3 - Version was skipped](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-3)**
@@ -50,9 +50,10 @@ Angular 2 is a complete rewrite from AngularJS.
 
 No major changes, objective was to increase performance and bug fix.
 * Released in March 2017
+* TypeScript 2
 * Components size reduced by 60%
 * Faster compilation
-* Server side rendering ???
+* Universal - Server side rendering
 
 **[Angular 5 - Increase performance ](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-5)**
 
@@ -61,7 +62,6 @@ No major improvements rather than increase performance of the overall framework
 * Build Optimizer, Zone & Compiler improvements
 * Universal State Transfer API and DOM Support
 * Internationalized Pipes
-* Progressive WEB Apps ???
 * AOT by default
 
 **[Angular 6 - Major release](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-6)** ✋
@@ -78,15 +78,15 @@ Angular 6 is a key version with a lot of content added like the use of Elements 
 * Tree Shakable Providers
 * Animations Performance Improvements
 * RxJS v6
-* Service Workers ???
+* Progressive WEB Apps & Service Workers
 * Ivy introduction
-* Typescript 3 ???
 * New Router ???
 
 **[Angular 7 - Ease of use](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-7)**
 
-No major updates here
+No major updates here.
 * Released in Oct 2018
+* Typescript 3
 * Bundle budgets in CLI.
 * Angular Material & CDK: Virtual Scrolling & Drag and Drop
 * Content Projection support in Angular Elements
