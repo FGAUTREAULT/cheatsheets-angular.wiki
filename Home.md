@@ -118,9 +118,13 @@ It is the synchronized major release with Angular CLI 9 and Angular Material 9 a
 
 **[Angular 10](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-10)**
 
-Your text here...
+Small release because short and v9 was a major one.
 * Released in June 2020
-* Your text here...
+* New Angular Material Component Date Range Picker
+* Typescript 4
+* Warnings about CommonJS imports for performance
+* Optional Stricter Settings
+* NGCC & Async Locking Timeout
 
 
 ## Timeline
