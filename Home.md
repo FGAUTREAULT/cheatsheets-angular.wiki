@@ -27,6 +27,7 @@ Deprecation Guide:
 
 Angular 2 is a complete rewrite from AngularJS.
 * Released in september 2016
+* View Engine
 * Typescript, modern, faster, and highly scalable framework
 * Language available ES5, ES6, TypeScript or Dart
 * Web components based architecture
@@ -41,6 +42,7 @@ Angular 2 is a complete rewrite from AngularJS.
 * Zone
 * Material UI optional ???
 * ViewChild/ViewChildren
+* Lazy loading
 
 **[Angular 3 - Version was skipped](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-3)**
 
@@ -53,7 +55,7 @@ No major changes, objective was to increase performance and bug fix.
 * TypeScript 2
 * Components size reduced by 60%
 * Faster compilation
-* Universal - Server side rendering
+* **Universal - Server side rendering** 👀
 
 **[Angular 5 - Increase performance ](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-5)**
 
@@ -63,24 +65,23 @@ No major improvements rather than increase performance of the overall framework
 * Universal State Transfer API and DOM Support
 * Internationalized Pipes
 * AOT by default
+* **Progressive WEB Apps & Service Workers** 👀
 
 **[Angular 6 - Major release](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-6)** ✋
 
 Angular 6 is a key version with a lot of content added like the use of Elements to build reusable web component, Schematics, Material CDK, etc.
 * Released in May 2018
 * Two new angular cli commands added : ng update and ng add
-* Angular Elements
-* Component Dev Kit (CDK)
+* **Angular Elements** 👀
+* **Component Dev Kit (CDK)** 👀
 * Angular Material Starter Components
 * CLI Workspaces
-* Schematics
-* Library Support
+* **Schematics** 👀
+* **Library Support** 👀
 * Tree Shakable Providers
 * Animations Performance Improvements
-* RxJS v6
-* Progressive WEB Apps & Service Workers
+* **RxJS v6** 👀
 * Ivy introduction
-* New Router ???
 
 **[Angular 7 - Ease of use](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-7)**
 
@@ -88,7 +89,7 @@ No major updates here.
 * Released in Oct 2018
 * Typescript 3
 * Bundle budgets in CLI.
-* Angular Material & CDK: Virtual Scrolling & Drag and Drop
+* **Angular Material & CDK: Virtual Scrolling & Drag and Drop** 👀
 * Content Projection support in Angular Elements
 * Better error handling
 
@@ -97,9 +98,11 @@ No major updates here.
 Smaller, better, faster, stronger!
 * Released in May 2019
 * Differential Loading by Default
+* Route Configurations use Dynamic Imports
 * Builder & Workspace APIs in CLI.
-* Web Worker Support
 * ng deploy is added in Angular CLI 8.3.0
+* WEB Workers 👀
+* Switch to Ivy possible
 * Deprecation guide
 > _https://angular.io/guide/deprecations_
 
@@ -107,14 +110,15 @@ Smaller, better, faster, stronger!
 
 It is the synchronized major release with Angular CLI 9 and Angular Material 9 and came up with the most awaited Ivy compiler.
 * Released in Feb 2020
-* Ivy Compiler by default
+* **Ivy Compiler by default** 👀
 * New Options for providedIn property in @Injectable Decorator
-* Component harnesses
+* **Component harnesses** 👀
 * Angular Material New Component Google Maps & Youtube
 * Stability & performance
-* Testing
+* **Testing** 👀
 * Better Server Side Rendering
 * Type-Safe changes
+* **Lazy Load component with Ivy** 👀
 
 **[Angular 10](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-10)**
 
