@@ -16,8 +16,12 @@ So far repo should look like: 💻
     └── v5xx_PWA_Service_Worker
 </pre>
 
+In this particular version we are going to explore: **Progressive WEB Apps & Service Workers** 👀 💻
+This feature serve as an example and will not be merge along the core project neither maintained.
+> _Link to feature_
+
 FGA
-
-
+# Progressive WEB Apps
+# Service Workers
 
 LNO
