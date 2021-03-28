@@ -29,22 +29,22 @@ Deprecation Guide:
 
 Angular 2 is a complete rewrite from AngularJS.
 * Released in september 2016
-* View Engine
 * Typescript, modern, faster, and highly scalable framework
 * Language available ES5, ES6, TypeScript or Dart
 * Web components based architecture
 * Module, Directive/Pipe, Service, Template, Provider
+* Root Component/Module & bootstrapping
 * Dependency Injection
+* View Engine
 * Lyfecycle & Detect change
-* Router, Guard, Resolver, Lazyloading ??
-* Reactive Forms ??
+* Router, Guard, Resolver, Lazyloading
+* Reactive Forms
 * RxJS
 * Internationalization
 * AOT/JIT
 * Zone
 * Material UI optional ???
 * ViewChild/ViewChildren
-* Lazy loading
 
 **[Angular 3 - Version was skipped](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-3)**
 
