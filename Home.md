@@ -59,7 +59,7 @@ No major changes, objective was to increase performance and bug fix.
 * Faster compilation
 * **Universal - Server side rendering** 👀
 
-**[Angular 5 - Increase performance ](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-5)**
+**[Angular 5 - Increase performance ](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-5)** 💻
 
 No major improvements rather than increase performance of the overall framework
 * Released in Nov 2017
