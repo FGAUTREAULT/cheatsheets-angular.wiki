@@ -17,7 +17,7 @@ So far repo should look like: 💻
 </pre>
 
 In this particular version we are going to explore: **Progressive WEB Apps & Service Workers** 👀 💻
-This feature serve as an example and will not be merge along the core project neither maintained.
+This feature serves as an example and will not be merged along the core project neither maintained.
 > _Link to feature_
 
 FGA
