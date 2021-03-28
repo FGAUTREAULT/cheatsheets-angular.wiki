@@ -21,6 +21,7 @@ This feature serves as an example and will not be merged along the core project 
 > _Link to feature_
 
 FGA
+# Angular v5 project structure
 # Progressive WEB Apps
 # Service Workers
 
