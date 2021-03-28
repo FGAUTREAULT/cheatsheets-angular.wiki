@@ -38,8 +38,9 @@ Angular 2 is a complete rewrite from AngularJS.
 * Dependency Injection
 * View Engine
 * Lyfecycle & Detect change
-* Router, Guard, Resolver, Lazyloading
+* Router & Navigation, Guard, Resolver, Lazyloading
 * Reactive Forms
+* Http Client
 * Observables & RxJS
 * Internationalization
 * AOT/JIT
