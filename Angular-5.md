@@ -1,6 +1,20 @@
 _**[<< Back to Home](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki)**_
 
-Your text here
+This will be the first version for this repo to have a core base project and migrate & refactor along the way with angular versions.
+> _https://v5.angular.io/guide/architecture_
+
+So far repo should look like: 💻
+<pre>
+├── main
+    └── v5xx_Angular_Base_Project
+├── releases
+    └── v5xx_Angular_Base_Project
+├── develop
+    └── v5xx_Angular_Base_Project
+└── features
+    └── v5xx_Angular_Universal_SSR
+    └── v5xx_PWA_Service_Worker
+</pre>
 
 FGA
 
