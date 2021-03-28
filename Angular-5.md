@@ -3,6 +3,9 @@ _**[<< Back to Home](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki)**_
 This will be the first version for this repo to have a core base project and migrate & refactor along the way with angular versions.
 > _https://v5.angular.io/guide/architecture_
 
+As material UI is optional in Angular 5 here is the version used: 
+> _https://v5.material.angular.io/_
+
 So far repo should look like: 💻
 <pre>
 ├── main
