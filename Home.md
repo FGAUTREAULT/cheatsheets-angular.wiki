@@ -49,7 +49,7 @@ Angular 2 is a complete rewrite from AngularJS.
 * Internationalization
 * AOT/JIT
 * Zone
-* Material UI optional ???
+* Material UI optional
 * ViewChild/ViewChildren
 
 **[Angular 3 - Version was skipped](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-3)**
