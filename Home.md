@@ -146,5 +146,4 @@ Small release because short and v9 was a major one.
 # Best Practices
 > _https://itnext.io/clean-code-checklist-in-angular-%EF%B8%8F-10d4db877f74?s=03_
 # Security
-# Ressources
-> _https://www.ngdevelop.tech/angular/history/_
+# Examples
