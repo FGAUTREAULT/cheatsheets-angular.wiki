@@ -144,5 +144,6 @@ Small release because short and v9 was a major one.
 > _https://www.bootstrapdash.com/angular-release-date/_
 
 # Best Practices
+# Security
 # Ressources
 https://www.ngdevelop.tech/angular/history/
