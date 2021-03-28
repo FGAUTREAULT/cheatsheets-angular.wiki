@@ -40,7 +40,7 @@ Angular 2 is a complete rewrite from AngularJS.
 * Lyfecycle & Detect change
 * Router, Guard, Resolver, Lazyloading
 * Reactive Forms
-* RxJS
+* Observables & RxJS
 * Internationalization
 * AOT/JIT
 * Zone
