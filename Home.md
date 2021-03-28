@@ -28,6 +28,9 @@ Deprecation Guide:
 **[Angular 2 - Core Framework](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-2)** ✋
 
 Angular 2 is a complete rewrite from AngularJS.
+
+![Angular Concepts](https://v5.angular.io/generated/images/guide/architecture/overview2.png)
+
 * Released in september 2016
 * Typescript, modern, faster, and highly scalable framework
 * Language available ES5, ES6, TypeScript or Dart
