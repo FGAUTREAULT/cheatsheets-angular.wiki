@@ -1,5 +1,10 @@
 _Written by @Fabien Gautreault & @Ludovic Noel on March 2021_
 
+> _Legend_: 
+> <kbd> ✋ - Major Release </kbd> 
+> <kbd> 👀 - Main Feature </kbd> 
+> <kbd> 💻 - Demonstrated on the project </kbd> 
+
 Angular (commonly referred to as "Angular 2+" or "Angular v2 and above") is a TypeScript-based open-source web application framework led by the Angular Team at Google and by a community of individuals and corporations. Angular is a complete rewrite from the same team that built AngularJS.
 
 # History
@@ -118,7 +123,7 @@ Smaller, better, faster, stronger!
 
 It is the synchronized major release with Angular CLI 9 and Angular Material 9 and came up with the most awaited Ivy compiler.
 * Released in Feb 2020
-* **Ivy Compiler by default** 👀
+* **[Ivy compiler by default](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Compilators)** 👀
 * New Options for providedIn property in @Injectable Decorator
 * **Component harnesses** 👀
 * Angular Material New Component Google Maps & Youtube
