@@ -18,9 +18,15 @@ The angular team as been working on AOT compiler for that. Here is their quote:
 
 > _https://github.com/angular/angular/blob/master/CHANGELOG.md#view-engine_
 
-Read more on this page about compilation: [Compilators - JIT, AOT & IVY](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Compilators)
+Read more on this page about [Compilators - JIT, AOT & IVY](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Compilators)
 
 # Universal - Server side rendering 👀 💻
+The angular team took back the project to maintain it. Here is their quote: 
+> _Universal, the project that allows developers to run Angular on a server, is now up to date with Angular again, and has been adopted by the Angular team. This release now includes the results of the work from the Universal team over the last few months. The majority of the Universal code is now in platform-server. To learn more about this change, take a look the new renderModuleFactory method..._
+
+> _https://github.com/angular/angular/blob/master/CHANGELOG.md#universal_
+
+Read more on this page about [Universal](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Server-Side-Rendering)
 
 
-LNO
+# LNO
