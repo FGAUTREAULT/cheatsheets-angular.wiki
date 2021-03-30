@@ -18,10 +18,8 @@ Originally, the rewrite of AngularJS was called "Angular 2", but this led to con
 
 ### Versions
 Change logs:
-> _https://angular.io/guide/releases_
-
-> _https://github.com/angular/angular/blob/master/CHANGELOG.md_
-
+> _https://angular.io/guide/releases_  
+> _https://github.com/angular/angular/blob/master/CHANGELOG.md_  
 > _https://gist.github.com/LayZeeDK/c822cc812f75bb07b7c55d07ba2719b3_
 
 To easily update: 
