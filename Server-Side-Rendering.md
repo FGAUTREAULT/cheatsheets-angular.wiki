@@ -7,3 +7,5 @@ This feature serves as an example and will not be merged along the core project 
 
 # Server Side Rendering
 # Angular Universal
+## Demo repository
+> _https://github.com/robwormald/ng-universal-demo/_
