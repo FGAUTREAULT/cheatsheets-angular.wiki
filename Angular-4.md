@@ -1,12 +1,26 @@
 _**[<< Back to Home](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki)**_
 
+**No major changes, objective was to increase performance and bug fix.**
+
+## Release date: March 2017
+> _https://github.com/angular/angular/blob/4.4.x/CHANGELOG.md_
+## Compatibility: <kbd>Typescript 2.4.x</kbd> <kbd>Nodejs 6.9.x/8.9.x or later minor version</kbd> <kbd>Angular CLI 1.4.10</kbd>
+> _https://gist.github.com/LayZeeDK/c822cc812f75bb07b7c55d07ba2719b3_
+
+## Main Features
 In this particular version we are going to explore: **Universal - Server side rendering** 👀 💻
 This feature serves as an example and will not be merged along the core project neither maintained.
 > _Link to feature_
 
 FGA
-# Universal - Server side rendering
+## Components size reduced by 60%
+The angular team as been working on AOT compiler for that here is the quote: 
+> _We’ve made changes under to hood to what AOT generated code looks like. These changes reduce the size of the generated code for your components by around 60% in most cases. The more complex your templates are, the higher the savings. During our release candidate period, we heard from many developers that migrating to 4 reduced their production bundles by hundreds of kilobytes._
 
+Read more on this page about compilation: [Compilators - JIT, AOT & IVY](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Compilators)
+
+## Faster compilation
+# Universal - Server side rendering 👀 💻
 
 
 LNO
