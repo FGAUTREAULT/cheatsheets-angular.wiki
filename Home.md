@@ -66,7 +66,7 @@ No major changes, objective was to increase performance and bug fix.
 * TypeScript 2
 * Components size reduced by 60%
 * Faster compilation
-* **Universal - Server side rendering** 👀
+* **[Universal - Server Side Rendering](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Server-Side-Rendering)** 👀
 
 **[Angular 5 - Increase performance ](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-5)** 💻
 
