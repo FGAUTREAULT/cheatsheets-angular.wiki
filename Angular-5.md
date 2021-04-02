@@ -15,7 +15,7 @@ So far repo should look like: 💻
 ├── develop
     └── v5xx_Angular_Base_Project
 └── features
-    └── v5xx_Angular_Universal_SSR
+    ├── v5xx_Angular_Universal_SSR
     └── v5xx_PWA_Service_Worker
 </pre>
 
@@ -25,6 +25,38 @@ This feature serves as an example and will not be merged along the core project 
 
 FGA
 # Angular v5 project structure
+<pre>
+├── app
+     ├── modules
+       ├── home
+           ├── [+] components
+           ├── [+] pages
+           ├── home-routing.module.ts
+           └── home.module.ts
+     ├── core
+       ├── [+] authentication
+       ├── [+] footer
+       ├── [+] guards
+       ├── [+] http
+       ├── [+] interceptors
+       ├── [+] mocks
+       ├── [+] services
+       ├── [+] header
+       ├── core.module.ts
+       ├── ensureModuleLoadedOnceGuard.ts
+       └── logger.service.ts
+     ├── shared
+          ├── [+] components
+          ├── [+] directives
+          ├── [+] pipes
+          └── [+] model
+     └──[+] configs
+└── assets
+     └── scss
+          ├── [+] partials
+          ├── _base.scss
+          └── styles.scss
+</pre>
 # Progressive WEB Apps
 # Service Workers
 
