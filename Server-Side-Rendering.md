@@ -30,9 +30,9 @@ There is a lot to cover here so this page is still in progress. 🚧
                                   TTFB     FCP               FP                   DCL            TTI         Loaded
 ![Basic metrics Explanation](https://www.holisticseo.digital/wp-content/uploads/2020/08/performance-metrics.svg)
 
+### Server Rendering
 Server rendering generally produces a fast First Paint (FP) and First Contentful Paint (FCP). Running page logic and rendering on the server makes it possible to avoid sending lots of JavaScript to the client, which helps achieve a fast Time to Interactive (TTI). This makes sense, since with server rendering you’re really just sending text and links to the user’s browser. However, there is one primary drawback to this approach: generating pages on the server takes time, which can often result in a slower Time to First Byte (TTFB).
 
-### Server Rendering
 ### Static SSR
 ### SSR with rehydration
 ### CSR with prerendering
