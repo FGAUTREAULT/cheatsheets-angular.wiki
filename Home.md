@@ -4,6 +4,7 @@ _Written by @Fabien Gautreault & @Ludovic Noel on March 2021_
 > <kbd> ✋ - Major Release </kbd> 
 > <kbd> 👀 - Main Feature </kbd> 
 > <kbd> 💻 - Demonstrated on the project </kbd> 
+> <kbd> 🚧 - Work in progress </kbd> 
 
 Angular (commonly referred to as "Angular 2+" or "Angular v2 and above") is a TypeScript-based open-source web application framework led by the Angular Team at Google and by a community of individuals and corporations. Angular is a complete rewrite from the same team that built AngularJS.
 
@@ -66,7 +67,7 @@ No major changes, objective was to increase performance and bug fix.
 * TypeScript 2
 * Components size reduced by 60%
 * Faster compilation
-* **[Universal - Server Side Rendering](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Server-Side-Rendering)** 👀
+* **[Universal - Server Side Rendering](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Server-Side-Rendering)** 👀🚧
 
 **[Angular 5 - Increase performance ](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-5)** 💻
 
