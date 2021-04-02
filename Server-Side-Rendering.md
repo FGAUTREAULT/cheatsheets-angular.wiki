@@ -42,6 +42,21 @@ Server rendering generally produces a fast First Paint (FP) and First Contentful
 A normal Angular application executes in the browser, rendering pages in the DOM in response to user actions. Angular Universal executes on the server, generating static application pages that later get bootstrapped on the client. This means that the application generally renders more quickly, giving users a chance to view the application layout before it becomes fully interactive.
 > _https://angular.io/guide/universal#universal-tutorial_
 
+## Why use server-side rendering?
+There are three main reasons to create a Universal version of your app.
+* Facilitate web crawlers through search engine optimization (SEO)
+* Improve performance on mobile and low-powered devices
+* Show the first page quickly with a first-contentful paint (FCP)
+
+## Universal Server Web
+Any web server technology can serve a Universal app as long as it can call Universal's renderModule() function.
+> _https://angular.io/api/platform-server/renderModule_
+
+The renderModule() function takes as inputs a template HTML page (usually index.html), an Angular module containing components, and a route that determines which components to display. The route comes from the client's request to the server.
+
+Each request results in the appropriate view for the requested route. The renderModule() function renders the view within the <app> tag of the template, creating a finished HTML page for the client.
+
+Finally, the server returns the rendered page to the client.
 
 ## Demo repository
 > _https://github.com/robwormald/ng-universal-demo/_
