@@ -21,6 +21,22 @@ This feature serves as an example and will not be merged along the core project 
 
 Read more details about the theory on this excellent article by [Google Fundamentals](https://developers.google.com/web/updates/2019/02/rendering-on-the-web).
 
+There is a lot to cover here so this page is still in progress. 🚧
+
+## Different Techniques
+![Different SSR Techniques](https://developers.google.com/web/updates/images/2019/02/rendering-on-the-web/infographic.png)
+
+### Basics
+![Basic metrics Explanation](https://www.holisticseo.digital/wp-content/uploads/2020/08/performance-metrics.svg)
+
+Server rendering generally produces a fast First Paint (FP) and First Contentful Paint (FCP). Running page logic and rendering on the server makes it possible to avoid sending lots of JavaScript to the client, which helps achieve a fast Time to Interactive (TTI). This makes sense, since with server rendering you’re really just sending text and links to the user’s browser. However, there is one primary drawback to this approach: generating pages on the server takes time, which can often result in a slower Time to First Byte (TTFB).
+
+### Server Rendering
+### Static SSR
+### SSR with rehydration
+### CSR with prerendering
+### Full CSR
+
 # Angular Universal
 ## Demo repository
 > _https://github.com/robwormald/ng-universal-demo/_
