@@ -7,8 +7,5 @@ The basic building blocks of an Angular application are NgModules, which provide
 See project architecture describe in Angular 5 page.
 
 
-FGA
-
-
 
 LNO
