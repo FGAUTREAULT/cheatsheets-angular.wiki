@@ -76,7 +76,7 @@ Do structure the app such that you can Locate code quickly, Identify the code at
 * Locate: maintain descriptive and clear folder structure and file to work efficiently.
 * Identify: name files to instantly know its content.
 * Flat: create folder only if a new one is required for readability.
-* Try-DRY: Don't Repeat Yourself but don't sacrifice redeability.
+* Try-DRY: Don't Repeat Yourself but don't sacrifice readability.
 
 ## Folders
 * App Module: Every app requires at least one root NgModule. Should import the Core module ([only once!](https://v5.angular.io/guide/styleguide#prevent-re-import-of-the-core-module))
