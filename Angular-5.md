@@ -86,6 +86,34 @@ Do structure the app such that you can Locate code quickly, Identify the code at
 * Lazy loaded feature: The folder makes it easy to identify and isolate the feature content, with its own routing, module and components. Beware directly importing and using a module will load it immediately when the intention is to load it on demand.
 
 # Progressive WEB Apps
-# Service Workers
+Service workers augment the traditional web deployment model and empower applications to deliver a user experience with the reliability and performance on par with natively-installed code. Adding a service worker to an Angular application is one of the steps for turning an application into a [Progressive Web App](https://web.dev/progressive-web-apps/) (also known as a PWA).
 
-LNO
+# Service Workers
+At its simplest, a service worker is a script that runs in the web browser and manages caching for an application.
+
+The Angular service worker's behavior follows that design goal:
+* Caching an application is like installing a native application. The application is cached as one unit, and all files update together.
+* A running application continues to run with the same version of all files. It does not suddenly start receiving cached files from a newer version, which are likely incompatible.
+* When users refresh the application, they see the latest fully cached version. New tabs load the latest cached code.
+* Updates happen in the background, relatively quickly after changes are published. The previous version of the application is served until an update is installed and ready.
+* The service worker conserves bandwidth when possible. Resources are only downloaded if they've changed.
+
+To support these behaviors, the Angular service worker loads a manifest file from the server. The manifest describes the resources to cache and includes hashes of every file's contents.
+
+In order for service workers to be registered, the application must be accessed over HTTPS, not HTTP. Browsers ignore service workers on pages that are served over an insecure connection. The reason is that service workers are quite powerful, so extra care needs to be taken to ensure the service worker script has not been tampered with.
+
+<pre>
+ng add @angular/pwa --project *project-name*
+ng build
+http-server -p 8080 -c-1 dist/<project-name>
+</pre>
+
+> _https://angular.io/guide/service-worker-intro_
+
+To try the service worker, use the dev tool and simulate an internet shortage with the offline option. See the file <kbd>ngsw-config.json</kbd> for the file cached. As "Build artifacts (JS and CSS bundles)" are cached by default you should still be able to see content. Requests of course would fail to update content retrieved from the server.
+
+Beware even if you update the server and redeploy, you need to forcely refresh the page to query the update. The Angular service worker is doing its job and serving the version of the application that it has installed, even though there is an update available. In the interest of speed, the service worker doesn't wait to check for updates before it serves the application that it has cached.
+
+If you look at the http-server logs, you can see the service worker requesting <kbd>ngsw.json</kbd>. This is how the service worker checks for updates.
+
+> _See [ServiceWorkerModule](https://angular.io/api/service-worker/ServiceWorkerModule) to check or pilot updates._ 
