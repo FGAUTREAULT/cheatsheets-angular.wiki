@@ -1,5 +1,3 @@
-_Written by @Fabien Gautreault & @Ludovic Noel on March 2021_
-
 > _Legend_: 
 > <kbd> ✋ - Major Release </kbd> 
 > <kbd> 👀 - Main Feature </kbd> 
