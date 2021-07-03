@@ -158,4 +158,3 @@ Small release because short and v9 was a major one.
 * MVC vs Component tree
 * Two way vs One way binding
 * Regular DOM vs Virtual DOM
-## [Compiler](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Compiler)
