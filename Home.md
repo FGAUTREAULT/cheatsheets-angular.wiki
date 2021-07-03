@@ -149,3 +149,8 @@ Small release because short and v9 was a major one.
 > _https://itnext.io/clean-code-checklist-in-angular-%EF%B8%8F-10d4db877f74?s=03_
 # Security
 # [Examples](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Examples)
+# [Angular vs React](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-vs-React)
+* Framework vs Library
+* MVC vs Component tree
+* Two way vs One way binding
+* Regular DOM vs Virtual DOM
