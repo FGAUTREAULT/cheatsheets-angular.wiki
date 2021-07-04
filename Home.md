@@ -44,7 +44,7 @@ Angular 2 is a complete rewrite from AngularJS.
 * Dependency Injection
 * View Engine
 * Lyfecycle & Detect change
-* Router & Navigation, Guard, Resolver, Lazyloading
+* Router & Navigation, Guard, Resolver, [Lazy-loading](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Lazy-loading)
 * Reactive Forms
 * HttpClient & Interceptors
 * Observables & RxJS
@@ -128,7 +128,7 @@ It is the synchronized major release with Angular CLI 9 and Angular Material 9 a
 * **Testing** 👀
 * Better Server Side Rendering
 * Type-Safe changes
-* **Lazy Load component with Ivy** 👀
+* [**Lazy Load component with Ivy**](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Lazy-loading) 👀
 
 **[Angular 10](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-10)**
 
