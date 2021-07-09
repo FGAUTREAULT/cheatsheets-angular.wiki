@@ -140,8 +140,8 @@ Small release because short and v9 was a major one.
 * Optional Stricter Settings
 * NGCC & Async Locking Timeout
 
-**[Angular 11](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-11)** 
-**[Angular 12](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-12)** 
+**[Angular 11](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-11)** 🚧  
+**[Angular 12](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-12)** 🚧  
 > _[Release Recap](https://youtu.be/3G07qur3E38)_
 
 
