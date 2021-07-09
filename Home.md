@@ -140,6 +140,10 @@ Small release because short and v9 was a major one.
 * Optional Stricter Settings
 * NGCC & Async Locking Timeout
 
+**[Angular 11](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-11)** 
+**[Angular 12](https://github.com/FGAUTREAULT/cheatsheets-angular/wiki/Angular-12)** 
+> _[Release Recap](https://youtu.be/3G07qur3E38)_
+
 
 ## Timeline
 ![Angular Timeline](https://i1.wp.com/www.bootstrapdash.com/wp-content/uploads/2020/07/timeline-angular-js.jpg?resize=1000%2C800&ssl=1)
